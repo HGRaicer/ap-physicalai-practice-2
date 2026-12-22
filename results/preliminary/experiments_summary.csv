@@ -1,0 +1,3 @@
+﻿experiment,code_change,command,mean_reward,sr,grasps,delta_mean_reward,delta_sr,train_time_min,mean_pos_err_m,learning_rate,init_std,seed,behavior
+my_first_run,см. config.json,python3 train.py --exp_name my_first_run,1419.57,10/10,10/10,—,—,96.0,0.0081,0.0003,0.5,31,"Уверенно захватывает (10/10) и точно доставляет куб к цели (10/10, ср. ошибка 0.008 м)."
+PandaPickCube_20261127_172345,см. config.json,python3 train.py --exp_name PandaPickCube_20261127_172345,696.46,0/10,0/10,-723.11 (-50.9%),-10/10,94.6,0.368,0.001,1.0,1,"Не захватывает и не доставляет куб (0/10), ср. расст. до цели 0.368 м."

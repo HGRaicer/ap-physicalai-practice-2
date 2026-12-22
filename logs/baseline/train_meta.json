@@ -1,0 +1,23 @@
+{
+  "exp_name": "baseline",
+  "elapsed_seconds": 2358.0,
+  "elapsed_minutes": 39.3,
+  "num_envs": 4096,
+  "max_iters": 450,
+  "seed": 31,
+  "learning_rate": 0.0003,
+  "init_std": 0.5,
+  "entropy_coef": 0.004,
+  "obs_normalization": true,
+  "std_range": [
+    0.05,
+    1.5
+  ],
+  "code_change": "—",
+  "reward_scales": {
+    "box_target": 8.0,
+    "gripper_box": 4.0,
+    "no_floor_collision": 0.25,
+    "robot_target_qpos": 0.3
+  }
+}

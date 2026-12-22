@@ -1,0 +1,84 @@
+{
+  "checkpoint": "logs/qpos_strong/model_449.pt",
+  "seed": 42,
+  "episodes_count": 10,
+  "grasps": 0,
+  "successes": 0,
+  "success_rate_str": "0/10",
+  "success_rate": 0.0,
+  "mean_reward": 107.06,
+  "mean_final_pos_err": 0.368,
+  "threshold_m": 0.05,
+  "episodes": [
+    {
+      "episode": 1,
+      "reward": 106.92,
+      "grasped": false,
+      "success": false,
+      "final_pos_err": 0.2283
+    },
+    {
+      "episode": 2,
+      "reward": 106.31,
+      "grasped": false,
+      "success": false,
+      "final_pos_err": 0.3869
+    },
+    {
+      "episode": 3,
+      "reward": 110.39,
+      "grasped": false,
+      "success": false,
+      "final_pos_err": 0.4247
+    },
+    {
+      "episode": 4,
+      "reward": 109.56,
+      "grasped": false,
+      "success": false,
+      "final_pos_err": 0.3733
+    },
+    {
+      "episode": 5,
+      "reward": 101.36,
+      "grasped": false,
+      "success": false,
+      "final_pos_err": 0.3969
+    },
+    {
+      "episode": 6,
+      "reward": 108.03,
+      "grasped": false,
+      "success": false,
+      "final_pos_err": 0.2983
+    },
+    {
+      "episode": 7,
+      "reward": 105.18,
+      "grasped": false,
+      "success": false,
+      "final_pos_err": 0.3633
+    },
+    {
+      "episode": 8,
+      "reward": 108.69,
+      "grasped": false,
+      "success": false,
+      "final_pos_err": 0.4356
+    },
+    {
+      "episode": 9,
+      "reward": 113.29,
+      "grasped": false,
+      "success": false,
+      "final_pos_err": 0.3887
+    },
+    {
+      "episode": 10,
+      "reward": 100.89,
+      "grasped": false,
+      "success": false,
+      "final_pos_err": 0.3836
+    }
+  ]
+}

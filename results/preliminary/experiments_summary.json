@@ -1,0 +1,42 @@
+[
+  {
+    "experiment": "my_first_run",
+    "code_change": "см. config.json",
+    "command": "python3 train.py --exp_name my_first_run",
+    "last_step": 1000,
+    "mean_reward": 1419.57,
+    "sr": "10/10",
+    "sr_num": 10,
+    "sr_total": 10,
+    "grasps": "10/10",
+    "eval_mean_reward": 1430.09,
+    "mean_pos_err_m": 0.0081,
+    "train_time_min": 96.0,
+    "learning_rate": 0.0003,
+    "init_std": 0.5,
+    "seed": 31,
+    "behavior": "Уверенно захватывает (10/10) и точно доставляет куб к цели (10/10, ср. ошибка 0.008 м).",
+    "delta_mean_reward": "—",
+    "delta_sr": "—"
+  },
+  {
+    "experiment": "PandaPickCube_20261127_172345",
+    "code_change": "см. config.json",
+    "command": "python3 train.py --exp_name PandaPickCube_20261127_172345",
+    "last_step": 1000,
+    "mean_reward": 696.46,
+    "sr": "0/10",
+    "sr_num": 0,
+    "sr_total": 10,
+    "grasps": "0/10",
+    "eval_mean_reward": 701.16,
+    "mean_pos_err_m": 0.368,
+    "train_time_min": 94.6,
+    "learning_rate": 0.001,
+    "init_std": 1.0,
+    "seed": 1,
+    "behavior": "Не захватывает и не доставляет куб (0/10), ср. расст. до цели 0.368 м.",
+    "delta_mean_reward": "-723.11 (-50.9%)",
+    "delta_sr": "-10/10"
+  }
+]

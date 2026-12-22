@@ -1,0 +1,23 @@
+{
+  "exp_name": "no_floor_collision_strong",
+  "elapsed_seconds": 1980.8,
+  "elapsed_minutes": 33.01,
+  "num_envs": 4096,
+  "max_iters": 450,
+  "seed": 31,
+  "reward_scales": {
+    "box_target": 8.0,
+    "gripper_box": 4.0,
+    "no_floor_collision": 2.5,
+    "robot_target_qpos": 0.3
+  },
+  "learning_rate": 0.0003,
+  "init_std": 0.5,
+  "entropy_coef": 0.004,
+  "obs_normalization": true,
+  "std_range": [
+    0.05,
+    1.5
+  ],
+  "code_change": "env_cfg.reward_config.scales.no_floor_collision = 2.5"
+}
